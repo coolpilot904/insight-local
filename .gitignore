@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.DS_Store
+# never commit these: a backup holds your device numbers and every setting
+*.token
+settings*.json
+backup*.json
+*.csv

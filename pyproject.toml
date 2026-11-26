@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "insight-local"
+version = "0.1.0"
+description = "Read and write a Schneider Electric Insight gateway over its local web API"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+keywords = ["schneider", "insight", "insighthome", "insightfacility", "conext", "xw pro", "xanbus", "solar"]
+
+[project.scripts]
+insight-local = "insight_local:main"
+
+[tool.setuptools]
+py-modules = ["insight_local"]
